@@ -12,7 +12,7 @@ echo "deb https://packages.sury.org/php/ bullseye main" | tee /etc/apt/sources.l
 apt update
 
 # Install Dependencies
-apt install -y php8.1 php8.1-{mysql,mbstring,fpm} mariadb-server nginx git redis-server
+apt install -y php8.1 php8.1-{mysql,mbstring,dom,fpm} mariadb-server nginx git redis-server
 
 # Clone repository
 cd /var/www
