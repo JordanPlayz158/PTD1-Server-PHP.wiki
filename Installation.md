@@ -1,6 +1,6 @@
 This installation guide is made with Debian 11 in mind, this is the only supported distribution and version currently. This guide assumes you are using a bare bones instance of Debian 11 (no packages selected during installation, not even standard system utilities).
 
-```
+```bash
 # Add "add-apt-repository" command
 apt install -y software-properties-common curl apt-transport-https ca-certificates gnupg
 
